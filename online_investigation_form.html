@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ฟอร์มสรุปผลการสอบสวนกรณีสินค้าสูญหาย / เสียหาย</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; background: #f7f7f7; }
+    h2 { margin-top: 30px; }
+    form { background: #fff; padding: 20px; border-radius: 10px; }
+    label { display: block; margin-top: 12px; font-weight: bold; }
+    input, textarea, select { width: 100%; padding: 8px; margin-top: 5px; border-radius: 5px; border: 1px solid #ccc; }
+    textarea { height: 100px; }
+    .section { margin-top: 30px; }
+    button { padding: 10px 20px; margin-top: 20px; border: none; border-radius: 5px; background: #007bff; color: white; font-size: 16px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>ฟอร์มสรุปผลการสอบสวนกรณีสินค้าสูญหาย / เสียหาย</h1>
+  <form>
+
+    <!-- 1 ข้อมูลเบื้องต้น -->
+    <div class="section">
+      <h2>1. ข้อมูลเบื้องต้นของเหตุการณ์</h2>
+      <label>เลขที่เคส / Case No.</label>
+      <input type="text" />
+
+      <label>วันที่เกิดเหตุ</label>
+      <input type="date" />
+
+      <label>สถานที่เกิดเหตุ</label>
+      <input type="text" />
+
+      <label>ประเภทความเสียหาย</label>
+      <select>
+        <option>สูญหาย</option>
+        <option>เสียหาย</option>
+        <option>ทั้งสองอย่าง</option>
+      </select>
+
+      <label>ผู้แจ้งเหตุ</label>
+      <input type="text" />
+
+      <label>ตำแหน่ง</label>
+      <input type="text" />
+
+      <label>วันที่แจ้งเหตุ</label>
+      <input type="date" />
+    </div>
+
+    <!-- 2 รายละเอียดสินค้า -->
+    <div class="section">
+      <h2>2. รายละเอียดสินค้า</h2>
+      <label>รหัสสินค้า</label>
+      <input type="text" />
+
+      <label>ชื่อสินค้า</label>
+      <input type="text" />
+
+      <label>จำนวนสินค้า (ที่ได้รับผลกระทบ)</label>
+      <input type="number" />
+
+      <label>มูลค่าความเสียหายโดยประมาณ</label>
+      <input type="text" />
+    </div>
+
+    <!-- 3 Timeline -->
+    <div class="section">
+      <h2>3. ลำดับเหตุการณ์ (Timeline)</h2>
+      <textarea></textarea>
+    </div>
+
+    <!-- 4 ผู้เกี่ยวข้อง -->
+    <div class="section">
+      <h2>4. ผู้เกี่ยวข้อง</h2>
+      <label>พนักงานที่ปฏิบัติงานในช่วงเวลาเกิดเหตุ</label>
+      <textarea></textarea>
+
+      <label>ผู้พบความผิดปกติครั้งแรก</label>
+      <input type="text" />
+
+      <label>บุคคลภายนอกที่เกี่ยวข้อง (ถ้ามี)</label>
+      <input type="text" />
+    </div>
+
+    <!-- 5 การตรวจสอบ -->
+    <div class="section">
+      <h2>5. การตรวจสอบสถานที่ / ระบบ / อุปกรณ์</h2>
+      <label>ผลการตรวจสอบกล้องวงจรปิด (CCTV)</label>
+      <select>
+        <option>พบภาพ</option>
+        <option>ไม่พบภาพ</option>
+        <option>ไม่มีกล้อง</option>
+      </select>
+
+      <label>สรุปผลจากภาพกล้อง</label>
+      <textarea></textarea>
+
+      <label>สภาพพื้นที่จัดเก็บ / คลังสินค้า</label>
+      <textarea></textarea>
+
+      <label>การตรวจสอบอุปกรณ์ / เครื่องมือ</label>
+      <textarea></textarea>
+    </div>
+
+    <!-- 6 ผลสอบสวน -->
+    <div class="section">
+      <h2>6. ผลการสอบสวน</h2>
+      <label>สาเหตุที่คาดว่าเกิดขึ้น</label>
+      <textarea></textarea>
+
+      <label>ประเภทความผิดพลาด</label>
+      <select>
+        <option>กระบวนการทำงาน</option>
+        <option>ความประมาทของพนักงาน</option>
+        <option>อุปกรณ์ชำรุด</option>
+        <option>ปัจจัยภายนอก</option>
+        <option>ยังไม่สามารถสรุปได้</option>
+      </select>
+
+      <label>รายละเอียดเพิ่มเติม</label>
+      <textarea></textarea>
+    </div>
+
+    <!-- 7 ความเสียหาย -->
+    <div class="section">
+      <h2>7. ความเสียหายและผลกระทบ</h2>
+      <label>ความเสียหายต่อสินค้า</label>
+      <textarea></textarea>
+
+      <label>ผลกระทบต่อการปฏิบัติงาน</label>
+      <textarea></textarea>
+
+      <label>ผลกระทบต่อคู่ค้า / ลูกค้า</label>
+      <textarea></textarea>
+    </div>
+
+    <!-- 8 ข้อเสนอแนะ -->
+    <div class="section">
+      <h2>8. ข้อเสนอแนะและมาตรการป้องกัน</h2>
+      <textarea></textarea>
+    </div>
+
+    <!-- 9 ผู้จัดทำ -->
+    <div class="section">
+      <h2>9. ผู้จัดทำรายงาน</h2>
+      <label>ชื่อผู้สรุปผล</label>
+      <input type="text" />
+
+      <label>ตำแหน่ง</label>
+      <input type="text" />
+
+      <label>วันที่สรุปผล</label>
+      <input type="date" />
+    </div>
+
+    <!-- 10 อนุมัติ -->
+    <div class="section">
+      <h2>10. การรับรองและอนุมัติ</h2>
+      <label>ผู้ตรวจทาน</label>
+      <input type="text" />
+
+      <label>วันที่ตรวจทาน</label>
+      <input type="date" />
+
+      <label>ผู้อนุมัติ</label>
+      <input type="text" />
+
+      <label>วันที่อนุมัติ</label>
+      <input type="date" />
+    </div>
+
+    <button type="submit">ส่งฟอร์ม</button>
+  </form>
+</body>
+</html>
